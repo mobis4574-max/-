@@ -1,0 +1,16 @@
+audioop-lts==0.2.2
+certifi==2025.11.12
+cffi==2.0.0
+charset-normalizer==3.4.4
+idna==3.11
+numpy==2.4.0
+pycparser==2.23
+pyTelegramBotAPI==4.29.1
+requests==2.32.5
+soundfile==0.13.1
+SpeechRecognition==3.14.4
+standard-aifc==3.13.0
+standard-chunk==3.13.0
+telebot==0.0.5
+typing_extensions==4.15.0
+urllib3==2.6.2
